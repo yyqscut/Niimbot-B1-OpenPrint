@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1030 288" width="1030" height="288" role="img" aria-labelledby="title desc">
+<title id="title">NIIMBOT B1 USB test results</title>
+<desc id="desc">Resending the same density setting took 4.416 seconds before the timing change and 2.668 seconds afterwards. Print speeds are estimated from progress samples.</desc>
+<rect width="1030" height="288" rx="16" fill="#f6f9fc"/>
+<g font-family="Segoe UI, Arial, sans-serif">
+<text x="30" y="43" font-size="25" font-weight="700" fill="#10293a" >One printer, three USB jobs</text>
+<text x="998" y="41" font-size="17" font-weight="500" fill="#526779" text-anchor="end">384 × 160 dots   /   20 mm   /   density 5</text>
+<path d="M30 63H1000" stroke="#cdd9e4"/>
+<text x="30" y="98" font-size="15" font-weight="700" fill="#526779" >RUN</text>
+<text x="290" y="98" font-size="15" font-weight="700" fill="#526779" >PRINT SPEED   (mm/s)</text>
+<text x="659" y="98" font-size="15" font-weight="700" fill="#526779" >WHOLE JOB   (seconds)</text>
+<rect x="30" y="118" width="34" height="34" rx="8" fill="#465d95"/>
+<text x="47" y="141" font-size="18" font-weight="700" fill="#ffffff" text-anchor="middle">A</text>
+<text x="78" y="141" font-size="18" font-weight="500" fill="#10293a" >Keep density 5</text>
+<rect x="290" y="128" width="246" height="14" rx="4" fill="#e4eaf0"/><rect x="290" y="128" width="243.91" height="14" rx="4" fill="#465d95"/>
+<text x="608" y="141" font-size="19" font-weight="700" fill="#465d95" text-anchor="end">39.66</text>
+<rect x="659" y="128" width="246" height="14" rx="4" fill="#e4eaf0"/><rect x="659" y="128" width="113.41" height="14" rx="4" fill="#465d95"/>
+<text x="998" y="141" font-size="19" font-weight="700" fill="#465d95" text-anchor="end">2.305</text>
+<rect x="30" y="170" width="34" height="34" rx="8" fill="#af532b"/>
+<text x="47" y="193" font-size="18" font-weight="700" fill="#ffffff" text-anchor="middle">B</text>
+<text x="78" y="193" font-size="18" font-weight="500" fill="#10293a" >Resend density 5</text>
+<rect x="290" y="180" width="246" height="14" rx="4" fill="#e4eaf0"/><rect x="290" y="180" width="47.23" height="14" rx="4" fill="#af532b"/>
+<text x="608" y="193" font-size="19" font-weight="700" fill="#af532b" text-anchor="end">7.68</text>
+<rect x="659" y="180" width="246" height="14" rx="4" fill="#e4eaf0"/><rect x="659" y="180" width="217.27" height="14" rx="4" fill="#af532b"/>
+<text x="998" y="193" font-size="19" font-weight="700" fill="#af532b" text-anchor="end">4.416</text>
+<rect x="30" y="222" width="34" height="34" rx="8" fill="#04786a"/>
+<text x="47" y="245" font-size="18" font-weight="700" fill="#ffffff" text-anchor="middle">C</text>
+<text x="78" y="245" font-size="18" font-weight="500" fill="#10293a" >Resend after tuning</text>
+<rect x="290" y="232" width="246" height="14" rx="4" fill="#e4eaf0"/><rect x="290" y="232" width="141.20" height="14" rx="4" fill="#04786a"/>
+<text x="608" y="245" font-size="19" font-weight="700" fill="#04786a" text-anchor="end">22.96</text>
+<rect x="659" y="232" width="246" height="14" rx="4" fill="#e4eaf0"/><rect x="659" y="232" width="131.27" height="14" rx="4" fill="#04786a"/>
+<text x="998" y="245" font-size="19" font-weight="700" fill="#04786a" text-anchor="end">2.668</text>
+</g>
+</svg>
